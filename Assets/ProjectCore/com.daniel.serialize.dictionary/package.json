@@ -1,0 +1,16 @@
+{
+  "name": "com.daniel.serialize.dictionary",
+  "displayName": "Serialized Dictionary",
+  "version": "1.0.0",
+  "unity": "6000.2",
+  "description": "Inspector-friendly, serializable dictionary with custom drawer (Runtime + Editor).",
+  "author": { "name": "Daniel", "url": "https://github.com/jhoon8903" },
+  "license": "MIT",
+  "samples": [
+    {
+      "displayName": "Basic Usage",
+      "description": "Minimal example of using the serialized dictionary.",
+      "path": "Samples~/BasicUsage"
+    }
+  ]
+}

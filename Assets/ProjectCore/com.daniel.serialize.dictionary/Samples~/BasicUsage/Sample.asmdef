@@ -1,0 +1,6 @@
+{
+  "name": "com.daniel.serialize.dictionary.sample",
+  "references": ["GUID:e8c8df0d59e34233be4d2fa828a5a947"],
+  "includePlatforms": [],
+  "autoReferenced": false
+}

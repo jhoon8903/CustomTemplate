@@ -1,0 +1,14 @@
+{
+  "name": "com.daniel.serialize.dictionary.editor",
+  "references": [
+    "com.daniel.serialize.dictionary.runtime"
+  ],
+  "includePlatforms": [ "Editor" ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "noEngineReferences": false
+}
