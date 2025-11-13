@@ -1,0 +1,10 @@
+{
+  "name": "com.daniel.newiap",
+  "displayName": "Daniel New IAP (v4/v5 bridge)",
+  "version": "0.1.0",
+  "unity": "6000.2",
+  "description": "Unity IAP v4/v5 호환 어댑터. Version Defines로 자동 분기.",
+  "dependencies": {
+    "com.unity.purchasing": "4.13.2"
+  }
+}

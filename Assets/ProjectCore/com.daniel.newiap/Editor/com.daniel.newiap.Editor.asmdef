@@ -1,0 +1,31 @@
+{
+    "name": "com.daniel.newiap.Editor",
+    "rootNamespace": "com.daniel.newiap.Editor",
+    "references": [
+        "com.daniel.newiap",
+        "UnityEngine.Purchasing",
+        "UnityEngine.Purchasing.Security"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.purchasing",
+            "expression": "[4.0.0,5.0.0)",
+            "define": "UNITY_PURCHASING_V4"
+        },
+        {
+            "name": "com.unity.purchasing",
+            "expression": "5.0.0",
+            "define": "UNITY_PURCHASING_V5"
+        }
+    ],
+    "noEngineReferences": false
+}

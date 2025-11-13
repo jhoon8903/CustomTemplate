@@ -3,7 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace ProjectCore.com.daniel.serialize.dictionary
+namespace com.daniel.serialize.dictionary
 {
     [Serializable]
     public class SerializableDictionary<TKey, TValue> : 

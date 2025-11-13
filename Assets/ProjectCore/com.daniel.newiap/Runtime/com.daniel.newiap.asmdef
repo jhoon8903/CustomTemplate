@@ -1,0 +1,28 @@
+{
+    "name": "com.daniel.newiap",
+    "rootNamespace": "com.daniel.newiap",
+    "references": [
+        "UnityEngine.Purchasing",
+        "UnityEngine.Purchasing.Security"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.purchasing",
+            "expression": "[4.0.0,5.0.0)",
+            "define": "UNITY_PURCHASING_V4"
+        },
+        {
+            "name": "com.unity.purchasing",
+            "expression": "5.0.0",
+            "define": "UNITY_PURCHASING_V5"
+        }
+    ],
+    "noEngineReferences": false
+}
